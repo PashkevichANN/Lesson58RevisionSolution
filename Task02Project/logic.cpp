@@ -8,23 +8,24 @@
 #include "logic.h"
 
 double calculate_arithmetical_mean_of_nonzero_elements(int* array, int size) {
+	if (size < 1) {
+		return 0.0;
+	}
+	
 	int n = 0;
 	double sum = 0.0;
 	
 	for (int i = 0; i < size; i++) {
 
-		if (size <= 0) {
-			return 0.0;
-		}
-
-		if (array[i] = 0) {
+		if (array[i] != 0) {
 			n++;
 			sum += array[i];
 		}
 
-
 	}
 
-
+	if (n == 0) {
+		return 0.0;
+	}
 	return sum / n;
 }

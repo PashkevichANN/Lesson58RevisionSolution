@@ -54,6 +54,7 @@ int count_local_extreme_numbers(int* array, int size) {
 	if (size <= 1) {
 		return 0;
 	}
+
 	int count = 0;
 	count += count_local_min(array, size) + count_local_max(array, size);
 
