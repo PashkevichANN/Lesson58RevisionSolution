@@ -10,10 +10,19 @@
 
 #include "logic.h"
 
+void swapping(int* x, int* y) {
+	if (*x < *y) {
+		int t = *x;
+		*x = *y;
+		*y = t;
+	}
+}
+
+
 void get_in_desc_order(int* a, int* b, int* c) {
-
-
-
-
+	 
+	swapping(a, b);
+	swapping(b, c);
+	swapping(a, b);
 
 }
